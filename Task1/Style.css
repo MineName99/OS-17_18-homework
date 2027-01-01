@@ -109,3 +109,12 @@ strong {
     color: #0f766e;
     font-size: 22px;
 }
+.section-row {
+    display: flex;
+    gap: 20px;
+}
+
+.section-row > section {
+    flex: 1;
+    min-width: 0;
+}
